@@ -1,0 +1,16 @@
+w w
+s s
+a a
+d d
+e e
+1 1
+2 2
+3 3
+4 4
+h h
+n n
+b b
+i i
+q q
+k k
+l l
